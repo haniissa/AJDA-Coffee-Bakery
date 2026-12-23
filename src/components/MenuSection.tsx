@@ -79,11 +79,11 @@ export function MenuSection({
           return (
             <TiltCard
               key={item.id}
-              maxDeg={4}
-              liftPx={2}
+              maxDeg={9}
+              liftPx={6}
               className="rounded-2xl bg-surface-card border border-hairline p-5 flex items-center justify-between gap-4 h-full"
             >
-              <div className="flex flex-col gap-1.5 min-w-0">
+              <div className="tilt-layer-sm flex flex-col gap-1.5 min-w-0">
                 <div className="flex flex-wrap items-center gap-2 text-xs">
                   <span className="font-semibold text-secondary">
                     {lang === 'ar' ? item.tagAr : item.tagEn}
@@ -117,7 +117,7 @@ export function MenuSection({
               <button
                 type="button"
                 onClick={() => onAddItem(item)}
-                className="btn btn-primary btn-sm h-10 min-h-10 rounded-lg px-3.5 sm:px-4 gap-1.5 font-semibold whitespace-nowrap shrink-0"
+                className="tilt-layer-md btn btn-primary btn-sm h-10 min-h-10 rounded-lg px-3.5 sm:px-4 gap-1.5 font-semibold whitespace-nowrap shrink-0 shadow-md"
               >
                 <Plus className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span className="hidden sm:inline">{t.addBtn}</span>

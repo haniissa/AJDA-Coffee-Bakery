@@ -318,11 +318,13 @@ export default function App() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 stage-3d items-stretch">
             {/* Main 3D Signature Card */}
             <TiltCard
-              maxDeg={5}
-              liftPx={3}
+              maxDeg={12}
+              liftPx={10}
+              restRotateX={3}
+              restRotateY={4.5}
               className="lg:col-span-8 relative rounded-2xl bg-surface-card border border-hairline p-3 sm:p-4 flex flex-col justify-between gap-3"
             >
-              <div className="relative rounded-xl overflow-hidden bg-surface-soft h-64 sm:h-80 lg:h-[26rem]">
+              <div className="tilt-layer-sm relative rounded-xl overflow-hidden bg-surface-soft h-64 sm:h-80 lg:h-[26rem]">
                 <ResilientImage
                   src={store.images.heroSignature}
                   alt="AJDA takeaway coffee cup and warm Chocolate Melting Cake"
@@ -344,7 +346,7 @@ export default function App() {
               </div>
 
               {/* Bottom Signature Combo Bar */}
-              <div className="float-z-lg rounded-xl bg-surface-soft border border-hairline p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="float-z-lg rounded-xl bg-surface-soft border border-hairline p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-md">
                 <div className="flex flex-col gap-0.5 min-w-0">
                   <span className="text-xs font-semibold text-secondary">
                     {t.heroCardTag}
@@ -358,7 +360,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={handleAddCombo}
-                  className="btn btn-primary btn-sm h-10 min-h-10 rounded-lg px-4 gap-2 font-mono font-bold tabular-nums whitespace-nowrap shrink-0"
+                  className="btn btn-primary btn-sm h-10 min-h-10 rounded-lg px-4 gap-2 font-mono font-bold tabular-nums whitespace-nowrap shrink-0 shadow-md"
                 >
                   <span>
                     {comboTotal} {t.currency}
@@ -370,11 +372,13 @@ export default function App() {
 
             {/* Secondary 3D Proof & Storefront Card */}
             <TiltCard
-              maxDeg={5}
-              liftPx={3}
+              maxDeg={13}
+              liftPx={10}
+              restRotateX={3}
+              restRotateY={-5.5}
               className="lg:col-span-4 rounded-2xl bg-surface-card border border-hairline p-3 sm:p-4 flex flex-col justify-between gap-4"
             >
-              <div className="rounded-xl overflow-hidden h-52 lg:h-56 bg-surface-soft">
+              <div className="tilt-layer-md rounded-xl overflow-hidden h-52 lg:h-56 bg-surface-soft shadow-sm">
                 <ResilientImage
                   src={store.images.storefrontNight}
                   alt="AJDA Coffee & Bakery glowing storefront at night on Petra Street"
@@ -384,7 +388,7 @@ export default function App() {
                 />
               </div>
 
-              <div className="flex flex-col gap-1.5 px-1">
+              <div className="tilt-layer-sm flex flex-col gap-1.5 px-1">
                 <span className="text-xs font-semibold text-primary">
                   {t.heroSideTag}
                 </span>
@@ -396,7 +400,7 @@ export default function App() {
                 </p>
               </div>
 
-              <div className="grid grid-cols-2 gap-4 px-1 pt-3.5 border-t border-hairline">
+              <div className="tilt-layer-sm grid grid-cols-2 gap-4 px-1 pt-3.5 border-t border-hairline">
                 <div className="flex flex-col gap-0.5">
                   <span className="font-mono text-base font-bold text-primary tabular-nums">
                     24/7
@@ -423,7 +427,7 @@ export default function App() {
           id="story"
           className="py-12 md:py-16 border-t border-hairline grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start scroll-mt-20"
         >
-          <div className="lg:col-span-5 flex flex-col gap-4">
+          <div className="lg:col-span-5 flex flex-col gap-4 stage-3d">
             <span className="text-xs font-semibold tracking-wide text-secondary">
               {t.storyEyebrow}
             </span>
@@ -433,23 +437,31 @@ export default function App() {
             <p className="text-base text-ink-muted leading-relaxed max-w-prose">
               {t.storyCopy}
             </p>
-            <div className="mt-2 rounded-xl bg-surface-soft border border-hairline p-5 flex flex-col gap-1.5">
-              <h3 className="text-base font-bold text-base-content">
+            <TiltCard
+              maxDeg={12}
+              liftPx={8}
+              restRotateX={2}
+              restRotateY={3}
+              className="mt-2 rounded-xl bg-surface-soft border border-hairline p-5 flex flex-col gap-1.5"
+            >
+              <h3 className="tilt-layer-sm text-base font-bold text-base-content">
                 {t.storyCard1Title}
               </h3>
-              <p className="text-sm text-ink-muted leading-relaxed">
+              <p className="tilt-layer-sm text-sm text-ink-muted leading-relaxed">
                 {t.storyCard1Body}
               </p>
-            </div>
+            </TiltCard>
           </div>
 
           <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-5 stage-3d items-stretch">
             <TiltCard
-              maxDeg={4}
-              liftPx={3}
+              maxDeg={12}
+              liftPx={9}
+              restRotateX={2.5}
+              restRotateY={4}
               className="rounded-2xl bg-surface-card border border-hairline p-4 flex flex-col gap-4 h-full"
             >
-              <div className="rounded-xl overflow-hidden h-56 bg-surface-soft">
+              <div className="tilt-layer-md rounded-xl overflow-hidden h-56 bg-surface-soft shadow-sm">
                 <ResilientImage
                   src={store.images.craftedTray}
                   alt="AJDA iced lattes and chocolate melting cake on tray"
@@ -457,7 +469,7 @@ export default function App() {
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div className="flex flex-col gap-1.5 px-1">
+              <div className="tilt-layer-sm flex flex-col gap-1.5 px-1">
                 <h3 className="text-lg font-bold text-base-content">
                   {t.storyCard2Title}
                 </h3>
@@ -468,11 +480,13 @@ export default function App() {
             </TiltCard>
 
             <TiltCard
-              maxDeg={4}
-              liftPx={3}
+              maxDeg={12}
+              liftPx={9}
+              restRotateX={2.5}
+              restRotateY={-4}
               className="rounded-2xl bg-surface-card border border-hairline p-4 flex flex-col gap-4 h-full"
             >
-              <div className="rounded-xl overflow-hidden h-56 bg-surface-soft">
+              <div className="tilt-layer-md rounded-xl overflow-hidden h-56 bg-surface-soft shadow-sm">
                 <ResilientImage
                   src={store.images.berryToast}
                   alt="AJDA fresh berry French toast brioche"
@@ -480,7 +494,7 @@ export default function App() {
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div className="flex flex-col gap-1.5 px-1">
+              <div className="tilt-layer-sm flex flex-col gap-1.5 px-1">
                 <h3 className="text-lg font-bold text-base-content">
                   {t.storyCard3Title}
                 </h3>
@@ -527,8 +541,8 @@ export default function App() {
 
             <div className="lg:col-span-6">
               <TiltCard
-                maxDeg={5}
-                liftPx={3}
+                maxDeg={11}
+                liftPx={8}
                 className="rounded-xl overflow-hidden bg-white/10 border border-white/20"
               >
                 <ResilientImage

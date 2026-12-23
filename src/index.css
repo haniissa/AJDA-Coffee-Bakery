@@ -101,25 +101,27 @@
 :root {
   --ajda-card: #ffffff;
   --ajda-card-soft: #f6f3ee;
+  --ajda-card-edge: #bfc4df;
   --ajda-variant: #e1e1f2;
   --ajda-muted: #444654;
   --ajda-outline: #c4c5d6;
   --ajda-roastery-bg: #00268f;
   --ajda-roastery-ink: #ffffff;
   --ajda-bar-accent: #fe794e;
-  --ajda-shadow-tint: rgba(0, 38, 143, 0.14);
+  --ajda-shadow-tint: rgba(0, 38, 143, 0.24);
 }
 
 :root.dark {
-  --ajda-card: #1c1c19;
-  --ajda-card-soft: #20201d;
+  --ajda-card: #1f1f1c;
+  --ajda-card-soft: #262622;
+  --ajda-card-edge: #050504;
   --ajda-variant: #2a2b36;
   --ajda-muted: #c4c5d6;
   --ajda-outline: #444654;
   --ajda-roastery-bg: #163cb8;
   --ajda-roastery-ink: #ffffff;
   --ajda-bar-accent: #ffb59e;
-  --ajda-shadow-tint: rgba(0, 0, 0, 0.45);
+  --ajda-shadow-tint: rgba(0, 0, 0, 0.68);
 }
 
 html {
@@ -144,37 +146,142 @@ html[dir="rtl"] .font-display {
 }
 
 .stage-3d {
-  perspective: 1100px;
+  perspective: 950px;
 }
 
 .tilt-3d {
+  position: relative;
   transform-style: preserve-3d;
+  will-change: transform;
+  transform: perspective(900px) rotateX(var(--rest-rx, 0deg)) rotateY(var(--rest-ry, 0deg)) translate3d(0, 0, 0);
   transition:
-    transform 200ms cubic-bezier(0.2, 0.8, 0.2, 1),
-    box-shadow 200ms ease-out;
+    transform 340ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 340ms cubic-bezier(0.22, 1, 0.36, 1);
   box-shadow:
-    0 20px 42px -14px var(--ajda-shadow-tint),
-    0 6px 16px -6px rgba(28, 28, 25, 0.08);
+    0 7px 0 0 var(--ajda-card-edge),
+    0 22px 40px -10px var(--ajda-shadow-tint),
+    0 10px 20px -6px rgba(28, 28, 25, 0.16);
+}
+
+.tilt-3d:hover {
+  transform: perspective(900px) rotateX(var(--rest-rx, 0deg)) rotateY(var(--rest-ry, 0deg)) translate3d(0, -6px, 16px);
+  box-shadow:
+    0 12px 0 0 var(--ajda-card-edge),
+    0 32px 54px -12px var(--ajda-shadow-tint),
+    0 18px 30px -8px rgba(28, 28, 25, 0.22);
+}
+
+.tilt-3d.is-tilting {
+  transition:
+    transform 60ms linear,
+    box-shadow 120ms ease-out;
+}
+
+.tilt-3d:active {
+  transform: perspective(900px) rotateX(0deg) rotateY(0deg) translate3d(0, 3px, -4px) scale(0.99);
+  box-shadow:
+    0 2px 0 0 var(--ajda-card-edge),
+    0 8px 16px -6px var(--ajda-shadow-tint);
+  transition:
+    transform 90ms ease-out,
+    box-shadow 90ms ease-out;
+}
+
+.tilt-glare {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+  transform: translateZ(1px);
+  opacity: var(--glare-opacity, 0);
+  transition: opacity 240ms ease-out;
+  background: radial-gradient(
+    440px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(255, 255, 255, 0.42),
+    rgba(255, 255, 255, 0.12) 38%,
+    transparent 70%
+  );
+}
+
+:root.dark .tilt-glare {
+  background: radial-gradient(
+    440px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(184, 195, 255, 0.3),
+    rgba(255, 181, 158, 0.1) 40%,
+    transparent 72%
+  );
+}
+
+.tilt-layer-sm,
+.tilt-layer-md,
+.tilt-layer-lg,
+.float-z-sm,
+.float-z-lg {
+  position: relative;
+  z-index: 2;
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateZ(0px);
+}
+
+.tilt-3d.is-tilting .tilt-layer-sm,
+.tilt-3d:hover .tilt-layer-sm {
+  transform: translateZ(20px);
+}
+
+.tilt-3d.is-tilting .tilt-layer-md,
+.tilt-3d:hover .tilt-layer-md {
+  transform: translateZ(34px);
+}
+
+.tilt-3d.is-tilting .tilt-layer-lg,
+.tilt-3d:hover .tilt-layer-lg {
+  transform: translateZ(50px);
 }
 
 .float-z-sm {
-  transform: translateZ(24px);
+  position: absolute;
+  z-index: 3;
+  transform: translateZ(28px);
 }
 
 .float-z-lg {
-  transform: translateZ(40px);
+  position: relative;
+  z-index: 3;
+  transform: translateZ(44px);
+}
+
+.tilt-3d.is-tilting .float-z-sm,
+.tilt-3d:hover .float-z-sm {
+  transform: translateZ(46px);
+}
+
+.tilt-3d.is-tilting .float-z-lg,
+.tilt-3d:hover .float-z-lg {
+  transform: translateZ(60px);
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  .tilt-3d {
+  .tilt-3d,
+  .tilt-3d.is-tilting,
+  .tilt-3d:hover,
+  .tilt-3d:active {
     transition: none !important;
     transform: none !important;
   }
+  .tilt-glare {
+    display: none !important;
+  }
+  .tilt-layer-sm,
+  .tilt-layer-md,
+  .tilt-layer-lg,
   .float-z-sm,
   .float-z-lg {
+    transition: none !important;
     transform: none !important;
   }
 }
