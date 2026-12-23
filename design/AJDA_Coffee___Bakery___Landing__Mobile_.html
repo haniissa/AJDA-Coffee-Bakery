@@ -1,0 +1,462 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJDA Coffee &amp; Bakery — Order Delivery 24/7 | Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2cd0d3c4d37f5629===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#00268F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#163CB8',
+        'light-on-primary-container': '#A7B6FF',
+        'light-secondary': '#A73A13',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE794E',
+        'light-on-secondary-container': '#6A1B00',
+        'light-tertiary': '#003C29',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FCF9F3',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F3',
+        'light-surface-dim': '#DCDAD4',
+        'light-surface-bright': '#FCF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#E1E1F2',
+        'light-on-surface-variant': '#444654',
+        'light-outline': '#747685',
+        'light-outline-variant': '#C4C5D6',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'dark-primary': '#B8C3FF',
+        'dark-on-primary': '#002487',
+        'dark-primary-container': '#163CB8',
+        'dark-on-primary-container': '#A7B6FF',
+        'dark-secondary': '#FFB59E',
+        'dark-on-secondary': '#5E1700',
+        'dark-secondary-container': '#8C2700',
+        'dark-on-secondary-container': '#FFA589',
+        'dark-tertiary': '#8AD6B3',
+        'dark-on-tertiary': '#003826',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353531',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#444654',
+        'dark-on-surface-variant': '#C4C5D6',
+        'dark-outline': '#8E909F',
+        'dark-outline-variant': '#444654',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['50px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-price': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-tilt': '220ms',
+        'drawer-enter': '260ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-tilt': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-tilt': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body { font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif; }
+    .stage-3d { perspective: 900px; }
+    .tilt-3d {
+      transform-style: preserve-3d;
+      transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 220ms ease-out;
+      box-shadow: 0 18px 36px -12px rgba(0, 38, 143, 0.14), 0 6px 14px -4px rgba(28, 28, 25, 0.08);
+    }
+    .float-z-sm { transform: translateZ(20px); }
+    .float-z-lg { transform: translateZ(32px); }
+    @media (prefers-reduced-motion: reduce) {
+      .tilt-3d { transition: none !important; transform: none !important; }
+      .float-z-sm, .float-z-lg { transform: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen">
+
+  <!-- Mobile Architectural Header -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 backdrop-blur border-b border-light-outline-variant px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+    <div class="flex items-center gap-gutter-sm min-w-0">
+      <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary text-light-on-primary font-headline text-title-md shadow-sm shrink-0">A</span>
+      <div class="flex flex-col min-w-0">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-none" data-i18n="brandName">AJDA Coffee</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant" data-i18n="brandSub">Open 24/7 · Irbid</span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-gutter-xs shrink-0">
+      <button id="lang-toggle" type="button" class="inline-flex items-center gap-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant px-3 py-1.5 text-light-on-surface" aria-label="Switch language between English and Arabic">
+        <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">translate</span>
+        <span id="lang-label" data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+      </button>
+
+      <button id="open-bag-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs rounded-md bg-light-primary text-light-on-primary px-3 py-1.5 shadow-sm">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+        <span id="bag-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary tabular-nums">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main class="px-gutter-md pb-24 flex flex-col gap-gutter-xl">
+
+    <!-- Mobile Hero with 3D Card Stage -->
+    <section class="pt-gutter-lg flex flex-col gap-gutter-md">
+      <div class="inline-flex items-center self-start gap-gutter-xs px-3 py-1 rounded-full bg-light-surface-variant text-light-primary border border-light-outline-variant">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Open now" class="inline-block w-2 h-2 rounded-full bg-light-secondary"></span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="heroPill">4.9 ★ (6,481) · Petra Street</span>
+      </div>
+
+      <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-surface text-balance" data-i18n="heroTitle">
+        Irbid&#39;s 24/7 Coffee &amp; Bakery, Delivered Warm.
+      </h1>
+
+      <!-- 3D Showcase Card -->
+      <div class="stage-3d my-gutter-xs">
+        <div class="tilt-3d relative rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAoe4cWcADt77KffTV3jTfebfwW_guzbfQWAKgVHlcBCYTQqS9eD5oW0vJ5IqqVU2_q0nHNZXKDqwUzEvkbIcqW8sk-7SJkyW3ZcQkvDn_LrXfDSWApWFlk_nedMgGZgs0ctnkrwmnAjPz__i1COaPlXfyvGbiL4t6r3mZpAxfvhNN5i3oO5dG8SnI_Wim3FBeyamnQYAETAI1WiiP8GvDvYH68bD8dAidlcte_R0fWML_aDiNuWq2-j-tN" alt="AJDA coffee cup and Chocolate Melting Cake" class="w-full h-56 object-cover rounded-lg" data-stitch-original-src="5d9b6eb868b64abb===../../images/hero_3d_signature.jpg">
+          <div class="float-z-sm absolute top-gutter-md right-gutter-md rounded-md bg-light-surface-container-lowest/95 border border-light-outline-variant px-2.5 py-1 flex items-center gap-gutter-xs shadow-md">
+            <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">star</span>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-on-surface tabular-nums">4.9</span>
+          </div>
+          <div class="float-z-lg mt-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary" data-i18n="heroCardTag">Most Ordered Combo</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface" data-i18n="heroCardTitle">Spanish Latte + Melting Cake</span>
+            </div>
+            <button type="button" onclick="addComboToBag()" class="inline-flex items-center gap-gutter-xs rounded-md bg-light-primary text-light-on-primary px-3 py-1.5 shrink-0">
+              <span data-design-text-token="mono-price" class="font-mono text-mono-price tabular-nums">9.25</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-i18n="heroSubtitle">
+        Specialty V60 pours, iced Spanish lattes, and molten chocolate cakes baked fresh around the clock.
+      </p>
+
+      <!-- Dual Delivery CTAs -->
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="https://www.talabat.com/jordan/ajda-coffee-bakery" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs rounded-md bg-light-primary text-light-on-primary py-3 px-gutter-md shadow-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">delivery_dining</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="ctaTalabat">Talabat</span>
+        </a>
+        <a href="#menu" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant py-3 px-gutter-md shadow-sm">
+          <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="ctaWhatsapp">WhatsApp</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Story Highlight Card -->
+    <section class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md stage-3d">
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface" data-i18n="storyTitle">Irbid&#39;s Living Room, 24/7</h2>
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-3d rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0B5aXsh3ZiLcryARgujj8X3q01SCUex_Zknm4vH3Pfs7yvlTnwKyHrgHh7dbOeUrP18KG3uu4QRIWKhM_OjBRg4hWWl38DyPo1xrwcPKAGv9_MApBfULYBZBrb6IyGBmprKF4HwrT7UA4uSNm-kh3jf2nyS3Eq_0ukfHXB4t6SF1GVsYhnhXE7c_vmw8UUlVoBJiqv_9mhSGDroReDpbr76ujbBG9SPvlhjz8X60xa7BZQzGQ3AClS_Q" alt="AJDA storefront at night" class="w-full h-44 object-cover rounded-md" data-stitch-original-src="8b4ecb1a921e85e2===../../uploads/google-maps-image-9ff7e7.jpg">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant p-gutter-xs" data-i18n="storyBody">
+          Since 2022 on Petra Street — specialty V60, warm Cheese Börek, and live music nights that never close.
+        </p>
+      </article>
+    </section>
+
+    <!-- Menu & Order Builder -->
+    <section id="menu" class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface" data-i18n="menuTitle">Build Your Order</h2>
+
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+        <div role="tablist" aria-label="Menu categories" class="flex flex-wrap gap-gutter-xs">
+          <button role="tab" data-cat="coffee" aria-selected="true" class="cat-tab rounded-md px-gutter-md py-1.5 bg-light-primary text-light-on-primary font-label text-label-sm" data-i18n="tabCoffee">Coffee</button>
+          <button role="tab" data-cat="bakery" aria-selected="false" class="cat-tab rounded-md px-gutter-md py-1.5 bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-i18n="tabBakery">Bakery</button>
+          <button role="tab" data-cat="breakfast" aria-selected="false" class="cat-tab rounded-md px-gutter-md py-1.5 bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-i18n="tabBreakfast">Breakfast</button>
+          <button role="tab" data-cat="roastery" aria-selected="false" class="cat-tab rounded-md px-gutter-md py-1.5 bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-i18n="tabRoastery">Roastery</button>
+        </div>
+      </div>
+
+      <div id="menu-grid" class="flex flex-col gap-gutter-sm stage-3d"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface" data-i18n="footerBrand">AJDA Coffee &amp; Bakery</span>
+      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" data-i18n="footerAddress">Petra Street, Irbid · Open 24/7 · 07 9267 0595</span>
+    </footer>
+  </main>
+
+  <!-- Mobile Sticky Bottom Checkout Bar -->
+  <div class="fixed bottom-3 left-gutter-md right-gutter-md z-50">
+    <div class="rounded-lg bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-2.5 shadow-xl flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-baseline gap-gutter-xs">
+        <span id="bar-summary" data-design-text-token="label-sm" class="font-label text-label-sm">2 items</span>
+        <span id="bar-total" data-design-text-token="mono-price" class="font-mono text-mono-price tabular-nums text-light-secondary-container">9.25 JOD</span>
+      </div>
+      <a id="whatsapp-checkout-link" href="https://wa.me/962792670595" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md bg-light-primary text-light-on-primary px-gutter-md py-1.5">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="sendWhatsapp">WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Mobile Bag Drawer -->
+  <div id="bag-drawer" hidden class="fixed inset-0 z-50 flex flex-col justify-end bg-light-on-surface/40">
+    <div class="bg-light-surface-container-lowest text-light-on-surface rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md shadow-2xl max-h-[80vh]">
+      <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md" data-i18n="drawerTitle">Your AJDA Bag</h2>
+        <button id="close-bag-btn" type="button" aria-label="Close order bag" class="w-9 h-9 rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="drawer-items" class="flex flex-col gap-gutter-sm overflow-y-auto"></div>
+      <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+        <span data-design-text-token="title-md" class="font-title text-title-md" data-i18n="drawerTotal">Total</span>
+        <span id="drawer-total-price" data-design-text-token="mono-price" class="font-mono text-mono-price text-light-primary tabular-nums">9.25 JOD</span>
+      </div>
+      <a id="drawer-whatsapp-link" href="https://wa.me/962792670595" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-primary text-light-on-primary py-3">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="sendWhatsapp">Send WhatsApp Order</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const MENU_ITEMS = [
+      { id: 'spanish-latte', cat: 'coffee', price: 3.75, nameEn: 'Iced Spanish Latte', nameAr: 'سبانش لاتيه مثلج', descEn: 'Double espresso & condensed milk.', descAr: 'إسبريسو مزدوج وحليب مكثف.' },
+      { id: 'v60', cat: 'coffee', price: 3.00, nameEn: 'V60 Pour-Over', nameAr: 'قهوة مقطرة V60', descEn: 'Hand-poured single origin roast.', descAr: 'قهوة مختصة مقطرة يدوياً.' },
+      { id: 'toffee-crunch', cat: 'coffee', price: 4.50, nameEn: 'Toffee Crunch Latte', nameAr: 'توفي كرانش لاتيه', descEn: 'Butter-toffee & caramel crunch.', descAr: 'شراب التوفي مع كراميل مقرمش.' },
+      { id: 'melting-cake', cat: 'bakery', price: 5.50, nameEn: 'Chocolate Melting Cake', nameAr: 'كيكة الشوكولاتة الذائبة', descEn: 'Warm molten center & hot cocoa.', descAr: 'كيكة دافئة بقلب شوكولاتة ذائب.' },
+      { id: 'cheese-borek', cat: 'bakery', price: 3.50, nameEn: 'Crispy Cheese Börek', nameAr: 'بوريك الجبنة المقرمش', descEn: 'Golden flaky pastry & melted cheese.', descAr: 'رقائق ذهبية محشوة بالجبنة.' },
+      { id: 'crunchy-cookies', cat: 'bakery', price: 6.00, nameEn: 'Crunchy Cookies Box', nameAr: 'بوكس كوكيز مقرمش', descEn: 'Crisp flakes & milk chocolate.', descAr: 'رقائق مقرمشة وشوكولاتة الحليب.' },
+      { id: 'berry-toast', cat: 'breakfast', price: 5.50, nameEn: 'Berry Brioche Toast', nameAr: 'فرنش توست بالتوت', descEn: 'Whipped cream & fresh berries.', descAr: 'بريوش محمص مع كريمة وتوت.' },
+      { id: 'granola-bowl', cat: 'breakfast', price: 4.50, nameEn: 'Berry Granola Bowl', nameAr: 'وعاء جرانولا بالتوت', descEn: 'House granola, banana & chia.', descAr: 'جرانولا محمصة مع فواكه وشيا.' },
+      { id: 'roast-house', cat: 'roastery', price: 8.50, nameEn: 'AJDA House Blend 250g', nameAr: 'خلطة أجدا ٢٥٠ غ', descEn: 'Dark chocolate & hazelnut notes.', descAr: 'تحميص إربد بنكهة الشوكولاتة.' }
+    ];
+
+    const I18N = {
+      en: {
+        brandName: 'AJDA Coffee', brandSub: 'Open 24/7 · Irbid', heroPill: '4.9 ★ (6,481) · Petra Street',
+        heroTitle: "Irbid's 24/7 Coffee & Bakery, Delivered Warm.",
+        heroSubtitle: 'Specialty V60 pours, iced Spanish lattes, and molten chocolate cakes baked fresh around the clock.',
+        heroCardTag: 'Most Ordered Combo', heroCardTitle: 'Spanish Latte + Melting Cake',
+        ctaTalabat: 'Talabat', ctaWhatsapp: 'WhatsApp', storyTitle: "Irbid's Living Room, 24/7",
+        storyBody: 'Since 2022 on Petra Street — specialty V60, warm Cheese Börek, and live music nights that never close.',
+        menuTitle: 'Build Your Order', tabCoffee: 'Coffee', tabBakery: 'Bakery', tabBreakfast: 'Breakfast', tabRoastery: 'Roastery',
+        footerBrand: 'AJDA Coffee & Bakery', footerAddress: 'Petra Street, Irbid · Open 24/7 · 07 9267 0595',
+        sendWhatsapp: 'WhatsApp', drawerTitle: 'Your AJDA Bag', drawerTotal: 'Total',
+        addBtn: 'Add', currency: 'JOD', itemsWord: 'items'
+      },
+      ar: {
+        brandName: 'أجدا للقهوة', brandSub: 'مفتوح ٢٤/٧ · إربد', heroPill: '٤.٩ ★ (٦,٤٨١) · شارع البتراء',
+        heroTitle: 'قهوة ومخبوزات أجدا على مدار الساعة، تصلك دافئة.',
+        heroSubtitle: 'قهوة V60 مختصة، سبانش لاتيه مثلج، وكيكة الشوكولاتة الذائبة طازجة طوال اليوم.',
+        heroCardTag: 'الأكثر طلباً', heroCardTitle: 'سبانش لاتيه + كيكة الشوكولاتة',
+        ctaTalabat: 'طلبات', ctaWhatsapp: 'واتساب', storyTitle: 'غرفة معيشة إربد، ٢٤/٧',
+        storyBody: 'منذ ٢٠٢٢ في شارع البتراء — قهوة V60، بوريك دافئ، وأمسيات لا تغلق أبداً.',
+        menuTitle: 'اختر طلبك', tabCoffee: 'قهوة', tabBakery: 'مخبوزات', tabBreakfast: 'فطور', tabRoastery: 'محمصة',
+        footerBrand: 'أجدا · قهوة ومخبز', footerAddress: 'شارع البتراء، إربد · مفتوح ٢٤/٧ · 0792670595',
+        sendWhatsapp: 'واتساب', drawerTitle: 'سلة أجدا', drawerTotal: 'المجموع',
+        addBtn: 'أضف', currency: 'د.أ', itemsWord: 'أصناف'
+      }
+    };
+
+    let currentLang = 'en';
+    let currentCat = 'coffee';
+    let bag = [{ id: 'spanish-latte', qty: 1 }, { id: 'melting-cake', qty: 1 }];
+
+    function renderMenu() {
+      const t = I18N[currentLang];
+      const grid = document.getElementById('menu-grid');
+      grid.innerHTML = MENU_ITEMS.filter(i => i.cat === currentCat).map(item => `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="tilt-3d rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm"
+        >
+          <div class="flex flex-col">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${currentLang === 'ar' ? item.nameAr : item.nameEn}</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${currentLang === 'ar' ? item.descAr : item.descEn}</p>
+            <span data-design-text-token="mono-price" class="font-mono text-mono-price text-light-primary tabular-nums mt-1">${item.price.toFixed(2)} ${t.currency}</span>
+          </div>
+          <button type="button" onclick="addItemToBag('${item.id}')" class="rounded-md bg-light-primary text-light-on-primary px-gutter-md py-2 font-label text-label-sm shrink-0">${t.addBtn}</button>
+        </article>
+      `).join('');
+      attachTiltListeners();
+    }
+
+    function updateBagUI() {
+      const t = I18N[currentLang];
+      const totalQty = bag.reduce((s, b) => s + b.qty, 0);
+      const totalPrice = bag.reduce((s, b) => {
+        const item = MENU_ITEMS.find(m => m.id === b.id);
+        return s + (item ? item.price * b.qty : 0);
+      }, 0);
+      document.querySelector('#bag-count-badge span').textContent = totalQty;
+      document.getElementById('bar-summary').textContent = `${totalQty} ${t.itemsWord}`;
+      document.getElementById('bar-total').textContent = `${totalPrice.toFixed(2)} ${t.currency}`;
+      document.getElementById('drawer-total-price').textContent = `${totalPrice.toFixed(2)} ${t.currency}`;
+      const lines = bag.map(b => `${b.qty}x ${b.id}`).join('%0A');
+      const waUrl = `https://wa.me/962792670595?text=AJDA%20Order:%0A${lines}%0ATotal:%20${totalPrice.toFixed(2)}%20JOD`;
+      document.getElementById('whatsapp-checkout-link').href = waUrl;
+      document.getElementById('drawer-whatsapp-link').href = waUrl;
+      document.getElementById('drawer-items').innerHTML = bag.map(b => {
+        const item = MENU_ITEMS.find(m => m.id === b.id);
+        if (!item) return '';
+        return `
+          <div class="flex items-center justify-between p-gutter-sm rounded-md bg-light-surface-container-low">
+            <span class="font-title text-title-md">${currentLang === 'ar' ? item.nameAr : item.nameEn}</span>
+            <span class="font-mono text-mono-price text-light-primary tabular-nums">${b.qty} × ${item.price.toFixed(2)}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function addItemToBag(id) {
+      const found = bag.find(b => b.id === id);
+      if (found) found.qty += 1;
+      else bag.push({ id, qty: 1 });
+      updateBagUI();
+    }
+    function addComboToBag() { addItemToBag('spanish-latte'); addItemToBag('melting-cake'); }
+
+    document.querySelectorAll('.cat-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentCat = btn.dataset.cat;
+        document.querySelectorAll('.cat-tab').forEach(b => {
+          const active = b.dataset.cat === currentCat;
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+          b.className = active
+            ? 'cat-tab rounded-md px-gutter-md py-1.5 bg-light-primary text-light-on-primary font-label text-label-sm'
+            : 'cat-tab rounded-md px-gutter-md py-1.5 bg-light-surface-container text-light-on-surface-variant font-label text-label-sm';
+        });
+        renderMenu();
+      });
+    });
+
+    document.getElementById('lang-toggle').addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('lang-label').textContent = currentLang === 'en' ? 'AR' : 'EN';
+      const t = I18N[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.textContent = t[key];
+      });
+      renderMenu();
+      updateBagUI();
+    });
+
+    document.getElementById('open-bag-btn').addEventListener('click', () => {
+      document.getElementById('bag-drawer').hidden = false;
+    });
+    document.getElementById('close-bag-btn').addEventListener('click', () => {
+      document.getElementById('bag-drawer').hidden = true;
+    });
+
+    function attachTiltListeners() {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced) return;
+      document.querySelectorAll('.tilt-3d').forEach(card => {
+        if (card.dataset.tiltBound) return;
+        card.dataset.tiltBound = '1';
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = `rotateX(${(-y * 7).toFixed(2)}deg) rotateY(${(x * 7).toFixed(2)}deg) translateY(-3px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+    }
+
+    renderMenu();
+    updateBagUI();
+    attachTiltListeners();
+  </script>
+
+
+</body></html>

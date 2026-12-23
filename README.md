@@ -1,11 +1,33 @@
-<div align="center">
+# AJDA Coffee & Bakery — HonoJS & DaisyUI Demo
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Bilingual (English / Arabic RTL), light-and-dark themed storefront and WhatsApp/Talabat order builder for **AJDA Coffee & Bakery** (Petra Street, Irbid).
 
-  <h1>Built with AI Studio</h2>
+## Local Development (HonoJS + Vite)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+Starts the HonoJS server (`server.ts`) on port `3000` with Vite middleware and live API routes:
 
-</div>
+- `GET /api/health`
+- `GET /api/store`
+- `GET /api/menu` (supports `?cat=coffee|bakery|breakfast|roastery`)
+- `POST /api/orders/preview`
+
+## Production Full-Stack Run
+
+```bash
+npm run build
+NODE_ENV=production npm start
+```
+
+## GitHub Pages Client Demo Deployment
+
+This app uses a relative asset base path (`./`) and automatically falls back to its bundled catalog when served statically without a live HonoJS backend.
+
+1. Push this repository to GitHub on the `main` branch.
+2. In your GitHub repository, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, choose **GitHub Actions**.
+4. The workflow in `.github/workflows/deploy.yml` runs `npm run build:gh-pages`, adds `.nojekyll`, and publishes `./dist` to your live demo URL.

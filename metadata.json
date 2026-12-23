@@ -1,0 +1,6 @@
+{
+  "name": "AJDA Coffee & Bakery",
+  "description": "Irbid's 24/7 specialty coffee and bakery storefront with bilingual EN/AR RTL ordering, DaisyUI light/dark themes, HonoJS API backend, and GitHub Pages static export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

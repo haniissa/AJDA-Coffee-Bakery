@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="ajda-light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AJDA Coffee &amp; Bakery — Order Delivery 24/7 | Irbid</title>
+    <meta
+      name="description"
+      content="Irbid's 24/7 specialty coffee and bakery storefront with bilingual EN/AR RTL ordering, DaisyUI light/dark themes, HonoJS API backend, and GitHub Pages static export."
+    />
+    <meta property="og:title" content="AJDA Coffee &amp; Bakery — Order Delivery 24/7 | Irbid" />
+    <meta
+      property="og:description"
+      content="Specialty V60 pours, iced Spanish lattes, and molten chocolate cakes baked fresh around the clock in Irbid. Order via Talabat or WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('ajda_theme');
+          var theme = savedTheme === 'ajda-dark' ? 'ajda-dark' : 'ajda-light';
+          document.documentElement.setAttribute('data-theme', theme);
+          if (theme === 'ajda-dark') {
+            document.documentElement.classList.add('dark');
+          }
+          var savedLang = localStorage.getItem('ajda_lang');
+          if (savedLang === 'ar') {
+            document.documentElement.setAttribute('lang', 'ar');
+            document.documentElement.setAttribute('dir', 'rtl');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-base-100 text-base-content antialiased min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

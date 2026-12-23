@@ -1,0 +1,682 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJDA Coffee &amp; Bakery — Order Delivery 24/7 | Irbid</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2cd0d3c4d37f5629===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#00268F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#163CB8',
+        'light-on-primary-container': '#A7B6FF',
+        'light-secondary': '#A73A13',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE794E',
+        'light-on-secondary-container': '#6A1B00',
+        'light-tertiary': '#003C29',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FCF9F3',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F3',
+        'light-surface-dim': '#DCDAD4',
+        'light-surface-bright': '#FCF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F1EDE8',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#E1E1F2',
+        'light-on-surface-variant': '#444654',
+        'light-outline': '#747685',
+        'light-outline-variant': '#C4C5D6',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'dark-primary': '#B8C3FF',
+        'dark-on-primary': '#002487',
+        'dark-primary-container': '#163CB8',
+        'dark-on-primary-container': '#A7B6FF',
+        'dark-secondary': '#FFB59E',
+        'dark-on-secondary': '#5E1700',
+        'dark-secondary-container': '#8C2700',
+        'dark-on-secondary-container': '#FFA589',
+        'dark-tertiary': '#8AD6B3',
+        'dark-on-tertiary': '#003826',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353531',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#444654',
+        'dark-on-surface-variant': '#C4C5D6',
+        'dark-outline': '#8E909F',
+        'dark-outline-variant': '#444654',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['50px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-price': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-tilt': '220ms',
+        'drawer-enter': '260ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-tilt': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-tilt': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body { font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif; }
+    .stage-3d { perspective: 1100px; }
+    .tilt-3d {
+      transform-style: preserve-3d;
+      transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 220ms ease-out;
+      box-shadow: 0 22px 44px -14px rgba(0, 38, 143, 0.14), 0 8px 18px -6px rgba(28, 28, 25, 0.08);
+    }
+    .float-z-sm { transform: translateZ(24px); }
+    .float-z-lg { transform: translateZ(42px); }
+    @media (prefers-reduced-motion: reduce) {
+      .tilt-3d { transition: none !important; transform: none !important; }
+      .float-z-sm, .float-z-lg { transform: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen">
+
+  <!-- Architectural Top Header -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 backdrop-blur border-b border-light-outline-variant">
+    <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-3 flex items-center justify-between gap-gutter-sm">
+      <a href="#top" class="flex items-center gap-gutter-sm min-w-0">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-primary text-light-on-primary font-headline text-title-lg shadow-sm shrink-0">A</span>
+        <div class="flex flex-col min-w-0">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-none" data-i18n="brandName">AJDA Coffee &amp; Bakery</span>
+          <span data-design-text-token="label-sm" class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant" data-i18n="brandSub">The Returning Visitor · Irbid</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="#story" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-i18n="navStory">Our Story</a>
+        <a href="#menu" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-i18n="navMenu">Order Menu</a>
+        <a href="#roastery" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-i18n="navRoastery">Roastery</a>
+        <a href="#visit" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-i18n="navVisit">Visit 24/7</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+        <button id="lang-toggle" type="button" class="inline-flex items-center gap-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant px-gutter-sm sm:px-gutter-md py-2 text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" aria-label="Switch language between English and Arabic">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">translate</span>
+          <span id="lang-label" data-design-text-token="label-lg" class="hidden sm:inline font-label text-label-lg">العربية</span>
+        </button>
+
+        <button id="open-bag-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs sm:gap-gutter-sm rounded-md bg-light-primary text-light-on-primary px-gutter-md sm:px-gutter-lg py-2 shadow-md hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-lg" class="hidden sm:inline font-label text-label-lg" data-i18n="bagBtn">Order Bag</span>
+          <span id="bag-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary tabular-nums">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-gutter-lg pb-24">
+
+    <!-- Panoramic Editorial Hero + Dual 3D Stage -->
+    <section class="py-section flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md items-start">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-surface-variant text-light-primary border border-light-outline-variant">
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Open now" class="inline-block w-2.5 h-2.5 rounded-full bg-light-secondary"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="heroPill">Open 24/7 · Petra Street, Irbid</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-surface text-balance" data-i18n="heroTitle">
+            Irbid&#39;s 24/7 Coffee &amp; Bakery, Delivered Warm.
+          </h1>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md items-start">
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-i18n="heroSubtitle">
+            Specialty V60 pours, iced Spanish lattes, and molten chocolate cakes baked fresh around the clock. Order in seconds via Talabat or WhatsApp.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="https://www.talabat.com/jordan/ajda-coffee-bakery" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-primary text-light-on-primary px-gutter-xl py-3.5 shadow-lg hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">delivery_dining</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="ctaTalabat">Order on Talabat</span>
+            </a>
+
+            <a href="#menu" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-3.5 shadow-sm hover:bg-light-surface-container-low active:scale-95 transition-transform duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="ctaWhatsapp">Build Order</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dual 3D Spatial Showcase -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg stage-3d items-stretch">
+        <!-- Main 3D Product Card (8 cols) -->
+        <div class="lg:col-span-8 tilt-3d relative rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col justify-between">
+          <div class="rounded-lg overflow-hidden bg-light-surface-container-low h-80 md:h-96">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAoe4cWcADt77KffTV3jTfebfwW_guzbfQWAKgVHlcBCYTQqS9eD5oW0vJ5IqqVU2_q0nHNZXKDqwUzEvkbIcqW8sk-7SJkyW3ZcQkvDn_LrXfDSWApWFlk_nedMgGZgs0ctnkrwmnAjPz__i1COaPlXfyvGbiL4t6r3mZpAxfvhNN5i3oO5dG8SnI_Wim3FBeyamnQYAETAI1WiiP8GvDvYH68bD8dAidlcte_R0fWML_aDiNuWq2-j-tN" alt="AJDA takeaway coffee cup and warm Chocolate Melting Cake" class="w-full h-full object-cover" data-stitch-original-src="5d9b6eb868b64abb===../../images/hero_3d_signature.jpg">
+          </div>
+
+          <!-- Floating 3D Layer Top-Right -->
+          <div class="float-z-sm absolute top-gutter-lg right-gutter-lg rounded-md bg-light-surface-container-lowest/95 border border-light-outline-variant px-gutter-md py-2 shadow-lg flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">star</span>
+            <span data-design-text-token="mono-price" class="font-mono text-mono-price text-light-on-surface tabular-nums">4.9 · 6,481</span>
+          </div>
+
+          <!-- Floating 3D Layer Bottom -->
+          <div class="float-z-lg absolute -bottom-4 left-gutter-lg right-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-xl flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary" data-i18n="heroCardTag">Most Ordered Combo</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface" data-i18n="heroCardTitle">Iced Spanish Latte + Melting Cake</span>
+            </div>
+            <button type="button" onclick="addComboToBag()" class="inline-flex items-center gap-gutter-xs rounded-md bg-light-primary text-light-on-primary px-gutter-md py-2 hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+              <span data-design-text-token="mono-price" class="font-mono text-mono-price tabular-nums">9.25 JOD</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Secondary 3D Proof & Roastery Card (4 cols) -->
+        <div class="lg:col-span-4 tilt-3d rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md">
+          <div class="rounded-lg overflow-hidden h-52 bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0B5aXsh3ZiLcryARgujj8X3q01SCUex_Zknm4vH3Pfs7yvlTnwKyHrgHh7dbOeUrP18KG3uu4QRIWKhM_OjBRg4hWWl38DyPo1xrwcPKAGv9_MApBfULYBZBrb6IyGBmprKF4HwrT7UA4uSNm-kh3jf2nyS3Eq_0ukfHXB4t6SF1GVsYhnhXE7c_vmw8UUlVoBJiqv_9mhSGDroReDpbr76ujbBG9SPvlhjz8X60xa7BZQzGQ3AClS_Q" alt="AJDA Coffee &amp; Bakery glowing storefront at night" class="w-full h-full object-cover" data-stitch-original-src="8b4ecb1a921e85e2===../../uploads/google-maps-image-9ff7e7.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary" data-i18n="heroSideTag">Irbid · Petra Street</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface" data-i18n="heroSideTitle">Never Closes. 24/7.</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" data-i18n="heroSideBody">Average 25-minute delivery across Irbid, day or 3:00 AM.</p>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex flex-col">
+              <span data-design-text-token="mono-price" class="font-mono text-mono-price text-light-primary tabular-nums">24/7</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant" data-i18n="statHours">Open Always</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="mono-price" class="font-mono text-mono-price text-light-secondary tabular-nums">25 min</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant" data-i18n="statDelivery">Avg. Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Column Split Story & Staggered 3D Gallery -->
+    <section id="story" class="py-section border-t border-light-outline-variant grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary" data-i18n="storyEyebrow">Est. 2022 · Petra Street</span>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface" data-i18n="storyTitle">Irbid&#39;s Living Room, Day &amp; Night</h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant" data-i18n="storyCopy">
+          The same faces kept walking back in — that gave us &#34;The Returning Visitor&#34;. Whether it&#39;s 8:00 AM breakfast or 3:00 AM study coffee, our kitchen is open.
+        </p>
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs mt-gutter-sm">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface" data-i18n="storyCard1Title">Open 24 Hours, Every Day</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" data-i18n="storyCard1Body">Late-night cravings, early commutes, and live music evenings on our Petra Street terrace.</p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-gutter-lg stage-3d">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-3d rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="rounded-md overflow-hidden h-56 bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeb2QqZvOkCyPR3Ggr3FpbTeeqNgx38jlDz_rd2rHzdHHrrL0YyNmchQtqEagguTNDOUQyV47Fz0NZRP1DpnInkwcut8jGb2oMTWNDn8IcHtZ9aZKhzqperaltC71O5R0Ff_vl_aiN9k2bsmbMl0-GMXcnO5VJX7wUvVX0sV2pKUHa0fdSbr8gGnueBnibF0S0lgaOfeli4nsvBRMMouGRCv12eTtVtpBpv-brm5gcSHobKKBGzWYuKaQ" alt="AJDA iced lattes and chocolate melting cake on tray" class="w-full h-full object-cover" data-stitch-original-src="59de9d5a81b9b6cf===../../uploads/google-maps-image-10-b73a93.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface" data-i18n="storyCard2Title">Crafted to Order</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" data-i18n="storyCard2Body">Every V60 is weighed and timed; every Chocolate Melting Cake leaves warm with rich cocoa sauce.</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-3d rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="rounded-md overflow-hidden h-56 bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAonXyRQH4013wxnaKfuIHbcHVUNpV5wds3xCbPGvoM1dvYp45zQqFqQ0MNoWJP6J8fZKxYmWDBGE1LfW771Y6Nu-ZnZg40f1oJsracAl0irn6eY5qUIjxXWhiDvh_01njZHPFWdP2uTAuEjbgV9oJuzasbJ6DBSUUZdT935D93DLlZe1XHuIzZVZJCTS1zn7pF2I8a0Nk0Od2KfTHiNE7-TgRx0LthZxMSvpzvzqzqqSWP4qZ8jASgr50" alt="AJDA fresh berry French toast brioche" class="w-full h-full object-cover" data-stitch-original-src="ec56e2bc2a41dc8d===../../uploads/google-maps-image-3-056305.jpg">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface" data-i18n="storyCard3Title">Bakery &amp; Breakfast Plates</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" data-i18n="storyCard3Body">Flaky Cheese Börek, berry brioche French toast, and crisp granola bowls packed fresh for delivery.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Menu & Quick-Order Builder Section (2-Col Spacious Horizontal Cards) -->
+    <section id="menu" class="py-section border-t border-light-outline-variant">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary" data-i18n="menuEyebrow">Fast Delivery · Irbid</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface" data-i18n="menuTitle">Build Your Order</h2>
+        </div>
+
+        <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon">
+          <div role="tablist" aria-label="Menu categories" class="inline-flex flex-wrap gap-gutter-xs p-gutter-xs rounded-lg bg-light-surface-container border border-light-outline-variant">
+            <button role="tab" data-cat="coffee" aria-selected="true" class="cat-tab inline-flex items-center gap-gutter-xs rounded-md px-gutter-md py-2 bg-light-primary text-light-on-primary shadow-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_cafe</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="tabCoffee">Coffee &amp; Iced</span>
+            </button>
+            <button role="tab" data-cat="bakery" aria-selected="false" class="cat-tab inline-flex items-center gap-gutter-xs rounded-md px-gutter-md py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bakery_dining</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="tabBakery">Bakery &amp; Cakes</span>
+            </button>
+            <button role="tab" data-cat="breakfast" aria-selected="false" class="cat-tab inline-flex items-center gap-gutter-xs rounded-md px-gutter-md py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">brunch_dining</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="tabBreakfast">Breakfast</span>
+            </button>
+            <button role="tab" data-cat="roastery" aria-selected="false" class="cat-tab inline-flex items-center gap-gutter-xs rounded-md px-gutter-md py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="tabRoastery">Roastery</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch stage-3d">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- Cobalt Primary Roastery Spotlight -->
+    <section id="roastery" class="py-section border-t border-light-outline-variant">
+      <div class="rounded-xl bg-light-primary text-light-on-primary p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center stage-3d shadow-xl">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md items-start">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-full bg-light-primary-container text-light-on-primary border border-light-on-primary/30">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm" data-i18n="roasteryBadge">AJDA Roastery · Freshly Roasted</span>
+          </span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-primary" data-i18n="roasteryTitle">
+            Bring AJDA Home: Whole Beans &amp; Gift Boxes
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary/90 text-balance" data-i18n="roasteryBody">
+            Small-batch espresso and filter roasts from our Irbid roastery, ground to your brewer and delivered fresh.
+          </p>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" onclick="addItemToBag(&#39;roast-house&#39;)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm rounded-md bg-light-surface-container-lowest text-light-primary px-gutter-lg py-3 shadow-md hover:bg-light-surface-variant transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap" data-i18n="roasteryBtn">Add House Blend · 8.50 JOD</span>
+            </button>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="tilt-3d rounded-lg overflow-hidden bg-light-surface-container-lowest border border-light-on-primary/20">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDA0bRpZIxALmTmX04wvpsVLugGTfRvr53n1NPpDJswYfLC7elvKldJCejyMCku3Pc68gvepyMB5XVrt_PW3CHsxzX2crCq-0xGNNytScQcJlL2Q_pY0kLXS0a1H3xbhF1TASDIWn8XqcoN8bfLFaoaKtchwhTh8qAiuOtmewi4ZoxN-MHOiz8_BJgSgKbF7TEH-hmydRhwH6aXM6088v4-b_C7Z2v4bIawiFVf0VUfk53q0xPoTVOcHfuS" alt="AJDA Roastery whole bean bags and V60 dripper" class="w-full h-72 object-cover" data-stitch-original-src="d5db3c3f395429af===../../images/roastery_3d_beans.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Delivery Footer -->
+    <footer id="visit" class="py-section border-t border-light-outline-variant mb-20">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface" data-i18n="footerBrand">AJDA Coffee &amp; Bakery</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" data-i18n="footerAddress">Petra Street, 300m past Thaqafa Circle, Irbid, Jordan</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface" data-i18n="footerHoursTitle">Hours &amp; Phone</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" data-i18n="footerHours">Open 24 Hours, Every Day · 07 9267 0595</p>
+        </div>
+        <div class="flex flex-col gap-gutter-sm items-start md:items-end">
+          <a href="https://www.talabat.com/jordan/ajda-coffee-bakery" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md bg-light-primary text-light-on-primary px-gutter-lg py-2.5 shadow-sm hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="ctaTalabat">Order on Talabat</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Sticky Conversion Order Bar -->
+  <div id="sticky-order-bar" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 w-full max-w-3xl px-gutter-md">
+    <div class="rounded-lg bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-3 shadow-2xl flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-lg text-light-secondary-container" aria-hidden="true">shopping_bag</span>
+        <div class="flex items-baseline gap-gutter-sm">
+          <span id="bar-summary" data-design-text-token="label-lg" class="font-label text-label-lg">2 items</span>
+          <span id="bar-total" data-design-text-token="mono-price" class="font-mono text-mono-price tabular-nums text-light-secondary-container">9.25 JOD</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <a id="whatsapp-checkout-link" href="https://wa.me/962792670595" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs rounded-md bg-light-primary text-light-on-primary px-gutter-lg py-2 hover:bg-light-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="sendWhatsapp">Send WhatsApp Order</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Bag Drawer -->
+  <div id="bag-drawer" hidden class="fixed inset-0 z-50 flex justify-end bg-light-on-surface/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest text-light-on-surface h-full p-gutter-lg flex flex-col justify-between shadow-2xl">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md" data-i18n="drawerTitle">Your AJDA Bag</h2>
+          <button id="close-bag-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close order bag" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container-low border border-light-outline-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div id="drawer-items" class="flex flex-col gap-gutter-sm overflow-y-auto max-h-96"></div>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="title-md" class="font-title text-title-md" data-i18n="drawerTotal">Total</span>
+          <span id="drawer-total-price" data-design-text-token="mono-price" class="font-mono text-mono-price text-light-primary tabular-nums">9.25 JOD</span>
+        </div>
+        <a id="drawer-whatsapp-link" href="https://wa.me/962792670595" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-primary text-light-on-primary py-3.5 shadow-md hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="sendWhatsapp">Send WhatsApp Order</span>
+        </a>
+        <a href="https://www.talabat.com/jordan/ajda-coffee-bakery" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant py-3 hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg" data-i18n="ctaTalabat">Order on Talabat</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const MENU_ITEMS = [
+      { id: 'spanish-latte', cat: 'coffee', price: 3.75, tagEn: 'Best Seller', tagAr: 'الأكثر طلباً', nameEn: 'Iced Spanish Latte', nameAr: 'سبانش لاتيه مثلج', descEn: 'Double espresso, chilled milk, and caramelized condensed milk.', descAr: 'إسبريسو مزدوج مع حليب بارد وحليب مكثف محلى.' },
+      { id: 'v60', cat: 'coffee', price: 3.00, tagEn: 'Precision Brew', tagAr: 'تقطير يدوي', nameEn: 'V60 Pour-Over', nameAr: 'قهوة مقطرة V60', descEn: 'Weighed, timed, and hand-poured from AJDA Roastery single origins.', descAr: 'محضرة بدقة من محاصيل محمصة أجدا المختصة.' },
+      { id: 'toffee-crunch', cat: 'coffee', price: 4.50, tagEn: 'Signature', tagAr: 'سيجنتشر', nameEn: 'Toffee Crunch Latte', nameAr: 'توفي كرانش لاتيه', descEn: 'Velvety espresso with butter-toffee syrup and crisp caramel crunch.', descAr: 'إسبريسو ناعم مع شراب التوفي وقطع الكراميل المقرمشة.' },
+      { id: 'hot-choc', cat: 'coffee', price: 3.00, tagEn: '24/7 Favorite', tagAr: 'مفضل ٢٤/٧', nameEn: 'Classic Hot Chocolate', nameAr: 'هوت شوكليت كلاسيك', descEn: 'Rich Belgian cocoa steamed to a velvety finish in our signature cup.', descAr: 'كاكاو فاخر مع حليب مبخر في كوب أجدا.' },
+      { id: 'iced-matcha', cat: 'coffee', price: 4.00, tagEn: 'Fresh', tagAr: 'منعش', nameEn: 'Iced Coconut Matcha', nameAr: 'ماتشا مثلجة بجوز الهند', descEn: 'Japanese ceremonial matcha layered over chilled coconut cream.', descAr: 'ماتشا يابانية فاخرة مع رغوة جوز الهند الباردة.' },
+      { id: 'rose-latte', cat: 'coffee', price: 3.50, tagEn: 'Floral', tagAr: 'نكهة الورد', nameEn: 'Iced Rose Latte', nameAr: 'روز لاتيه مثلج', descEn: 'Smooth espresso balanced with delicate Damask rose essence.', descAr: 'إسبريسو متوازن مع لمسة عطرية من الورد الدمشقي.' },
+
+      { id: 'melting-cake', cat: 'bakery', price: 5.50, tagEn: '#1 Dessert', tagAr: 'الحلوى #١', nameEn: 'Chocolate Melting Cake', nameAr: 'كيكة الشوكولاتة الذائبة', descEn: 'Warm sponge with a molten center drenched in hot milk-chocolate sauce.', descAr: 'كيكة دافئة بقلب ذائب مغطاة بصلصة الشوكولاتة الساخنة.' },
+      { id: 'cheese-borek', cat: 'bakery', price: 3.50, tagEn: 'Baked Warm', tagAr: 'تخبز طازجة', nameEn: 'Crispy Cheese Börek', nameAr: 'بوريك الجبنة المقرمش', descEn: 'Golden flaky pastry layers filled with melted white cheese and herbs.', descAr: 'رقائق ذهبية مقرمشة محشوة بالجبنة الذائبة والأعشاب.' },
+      { id: 'crunchy-cookies', cat: 'bakery', price: 6.00, tagEn: 'Share Box', tagAr: 'بوكس مشاركة', nameEn: 'Crunchy Cookies Box', nameAr: 'بوكس كوكيز مقرمش', descEn: 'Crisp rice flakes, milk chocolate drizzle, and soft-center cookie bites.', descAr: 'رقائق مقرمشة مع شوكولاتة الحليب وقطع الكوكيز.' },
+
+      { id: 'berry-toast', cat: 'breakfast', price: 5.50, tagEn: 'Morning Hit', tagAr: 'فطور مميز', nameEn: 'Berry Brioche French Toast', nameAr: 'فرنش توست بالتوت', descEn: 'Thick toasted brioche topped with whipped cream, berries, and mint.', descAr: 'بريوش محمص مع كريمة مخفوقة وتوت طازج ونعناع.' },
+      { id: 'granola-bowl', cat: 'breakfast', price: 4.50, tagEn: 'Healthy', tagAr: 'صحي', nameEn: 'Berry & Chia Granola Bowl', nameAr: 'وعاء جرانولا بالتوت', descEn: 'Crunchy house granola, sliced banana, strawberries, blueberries, and chia.', descAr: 'جرانولا محمصة مع الموز والفراولة والتوت وبذور الشيا.' },
+      { id: 'tuna-brioche', cat: 'breakfast', price: 4.00, tagEn: 'Savory', tagAr: 'مالح', nameEn: 'Tuna Brioche Sandwich', nameAr: 'ساندويتش تونة بريوش', descEn: 'Toasted soft brioche filled with creamy herb-seasoned tuna.', descAr: 'خبز بريوش طري محمص محشو بخلطة التونة والأعشاب.' },
+
+      { id: 'roast-house', cat: 'roastery', price: 8.50, tagEn: '250g Bag', tagAr: '٢٥٠ غرام', nameEn: 'AJDA House Espresso Blend', nameAr: 'خلطة أجدا للإسبريسو', descEn: 'Roasted in Irbid. Notes of dark chocolate, roasted hazelnut, and caramel.', descAr: 'محمصة في إربد بنكهات الشوكولاتة الداكنة والبندق.' },
+      { id: 'roast-ethiopia', cat: 'roastery', price: 10.00, tagEn: '250g Bag', tagAr: '٢٥٠ غرام', nameEn: 'Ethiopia Guji Filter Roast', nameAr: 'قهوة إثيوبيا جوجي فلتر', descEn: 'Bright floral & stone-fruit profile roasted specifically for V60 and Chemex.', descAr: 'تحميص خفيف بنكهات الفواكه والزهور لقهوة V60.' }
+    ];
+
+    const I18N = {
+      en: {
+        brandName: 'AJDA Coffee & Bakery', brandSub: 'The Returning Visitor · Irbid',
+        navStory: 'Our Story', navMenu: 'Order Menu', navRoastery: 'Roastery', navVisit: 'Visit 24/7',
+        bagBtn: 'Order Bag', heroPill: 'Open 24/7 · Petra Street, Irbid',
+        heroTitle: "Irbid's 24/7 Coffee & Bakery, Delivered Warm.",
+        heroSubtitle: 'Specialty V60 pours, iced Spanish lattes, and molten chocolate cakes baked fresh around the clock. Order in seconds via Talabat or WhatsApp.',
+        ctaTalabat: 'Order on Talabat', ctaWhatsapp: 'Build Order',
+        heroCardTag: 'Most Ordered Combo', heroCardTitle: 'Iced Spanish Latte + Melting Cake',
+        heroSideTag: 'Irbid · Petra Street', heroSideTitle: 'Never Closes. 24/7.',
+        heroSideBody: 'Average 25-minute delivery across Irbid, day or 3:00 AM.',
+        statHours: 'Open Always', statDelivery: 'Avg. Delivery',
+        storyEyebrow: 'Est. 2022 · Petra Street', storyTitle: "Irbid's Living Room, Day & Night",
+        storyCopy: 'The same faces kept walking back in — that gave us "The Returning Visitor". Whether it\'s 8:00 AM breakfast or 3:00 AM study coffee, our kitchen is open.',
+        storyCard1Title: 'Open 24 Hours, Every Day', storyCard1Body: 'Late-night cravings, early commutes, and live music evenings on our Petra Street terrace.',
+        storyCard2Title: 'Crafted to Order', storyCard2Body: 'Every V60 is weighed and timed; every Chocolate Melting Cake leaves warm with rich cocoa sauce.',
+        storyCard3Title: 'Bakery & Breakfast Plates', storyCard3Body: 'Flaky Cheese Börek, berry brioche French toast, and crisp granola bowls packed fresh for delivery.',
+        menuEyebrow: 'Fast Delivery · Irbid', menuTitle: 'Build Your Order',
+        tabCoffee: 'Coffee & Iced', tabBakery: 'Bakery & Cakes', tabBreakfast: 'Breakfast', tabRoastery: 'Roastery',
+        roasteryBadge: 'AJDA Roastery · Freshly Roasted', roasteryTitle: 'Bring AJDA Home: Whole Beans & Gift Boxes',
+        roasteryBody: 'Small-batch espresso and filter roasts from our own Irbid roastery. Ground to your brewer—V60, espresso, or Turkish—and delivered to your door.',
+        roasteryBtn: 'Add House Blend · 8.50 JOD',
+        footerBrand: 'AJDA Coffee & Bakery', footerAddress: 'Petra Street, 300m past Thaqafa Circle, Irbid, Jordan',
+        footerHoursTitle: 'Hours & Phone', footerHours: 'Open 24 Hours, Every Day · 07 9267 0595',
+        sendWhatsapp: 'Send WhatsApp Order', drawerTitle: 'Your AJDA Bag', drawerTotal: 'Total',
+        addBtn: 'Add to Bag', currency: 'JOD', itemsWord: 'items'
+      },
+      ar: {
+        brandName: 'أجدا · قهوة ومخبز', brandSub: 'الزائر العائد · إربد',
+        navStory: 'قصتنا', navMenu: 'القائمة', navRoastery: 'المحمصة', navVisit: 'زيارتنا ٢٤/٧',
+        bagBtn: 'سلة الطلب', heroPill: 'مفتوح ٢٤/٧ · شارع البتراء، إربد',
+        heroTitle: 'قهوة ومخبوزات أجدا على مدار الساعة، تصلك دافئة.',
+        heroSubtitle: 'قهوة V60 مختصة، سبانش لاتيه مثلج، وكيكة الشوكولاتة الذائبة طازجة طوال اليوم والليل. اطلب الآن عبر طلبات أو واتساب.',
+        ctaTalabat: 'اطلب عبر طلبات', ctaWhatsapp: 'جهّز طلبك',
+        heroCardTag: 'الأكثر طلباً', heroCardTitle: 'سبانش لاتيه + كيكة الشوكولاتة الذائبة',
+        heroSideTag: 'إربد · شارع البتراء', heroSideTitle: 'مفتوح دائماً ٢٤/٧',
+        heroSideBody: 'متوسط التوصيل ٢٥ دقيقة في إربد نهاراً أو ٣ فجراً.',
+        statHours: 'مفتوح دائماً', statDelivery: 'متوسط التوصيل',
+        storyEyebrow: 'تأسس ٢٠٢٢ · شارع البتراء', storyTitle: 'غرفة معيشة إربد، ليلاً ونهاراً',
+        storyCopy: 'نفس الوجوه تعود إلينا كل يوم — ومن هنا جاء اسمنا "الزائر العائد". فطور الصباح أو قهوة الثالثة فجراً، بابنا لا يُغلق.',
+        storyCard1Title: 'مفتوح ٢٤ ساعة يومياً', storyCard1Body: 'طلبات منتصف الليل، قهوة الصباح الباكر، وأمسيات الموسيقى الحية في شارع البتراء.',
+        storyCard2Title: 'محضرة حسب الطلب', storyCard2Body: 'كل كوب V60 يُوزن ويُقطر بدقة، وكيكة الشوكولاتة تصلك دافئة بصلصة الكاكاو الغنية.',
+        storyCard3Title: 'مخبوزات وأطباق فطور', storyCard3Body: 'بوريك الجبنة المقرمش، فرنش توست بالتوت، وأطباق الجرانولا الطازجة للتوصيل.',
+        menuEyebrow: 'توصيل سريع · إربد', menuTitle: 'اختر طلبك',
+        tabCoffee: 'قهوة ومشروبات', tabBakery: 'مخبوزات وحلويات', tabBreakfast: 'الفطور', tabRoastery: 'المحمصة',
+        roasteryBadge: 'محمصة أجدا · تحميص طازج', roasteryTitle: 'قهوة أجدا في منزلك: حبوب كاملة وبوكسات هدايا',
+        roasteryBody: 'تحميص خاص للإسبريسو والفلتر من محمصتنا في إربد. نطحنها حسب طريقتك المفضلة وتصلك لباب بيتك.',
+        roasteryBtn: 'أضف خلطة أجدا · ٨.٥٠ د.أ',
+        footerBrand: 'أجدا · قهوة ومخبز', footerAddress: 'شارع البتراء، بعد دوار الثقافة بـ ٣٠٠ م، إربد، الأردن',
+        footerHoursTitle: 'ساعات العمل والهاتف', footerHours: 'مفتوح ٢٤ ساعة يومياً · 0792670595',
+        sendWhatsapp: 'أرسل الطلب عبر واتساب', drawerTitle: 'سلة طلبات أجدا', drawerTotal: 'المجموع',
+        addBtn: 'أضف للسلة', currency: 'د.أ', itemsWord: 'أصناف'
+      }
+    };
+
+    let currentLang = 'en';
+    let currentCat = 'coffee';
+    let bag = [
+      { id: 'spanish-latte', qty: 1 },
+      { id: 'melting-cake', qty: 1 }
+    ];
+
+    function renderMenu() {
+      const grid = document.getElementById('menu-grid');
+      const items = MENU_ITEMS.filter(i => i.cat === currentCat);
+      const t = I18N[currentLang];
+      grid.innerHTML = items.map(item => `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="tilt-3d rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md h-full"
+        >
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">${currentLang === 'ar' ? item.tagAr : item.tagEn}</span>
+              <span data-design-text-token="mono-price" class="font-mono text-mono-price text-light-primary tabular-nums">${item.price.toFixed(2)} ${t.currency}</span>
+            </div>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${currentLang === 'ar' ? item.nameAr : item.nameEn}</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${currentLang === 'ar' ? item.descAr : item.descEn}</p>
+          </div>
+          <button
+            type="button"
+            onclick="addItemToBag('${item.id}')"
+            class="inline-flex items-center gap-gutter-xs rounded-md bg-light-primary text-light-on-primary px-gutter-md py-2.5 hover:bg-light-primary-container transition-colors duration-state-change shrink-0"
+          >
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">${t.addBtn}</span>
+          </button>
+        </article>
+      `).join('');
+      attachTiltListeners();
+    }
+
+    function updateBagUI() {
+      const t = I18N[currentLang];
+      const totalQty = bag.reduce((s, b) => s + b.qty, 0);
+      const totalPrice = bag.reduce((s, b) => {
+        const item = MENU_ITEMS.find(m => m.id === b.id);
+        return s + (item ? item.price * b.qty : 0);
+      }, 0);
+
+      document.querySelector('#bag-count-badge span').textContent = totalQty;
+      document.getElementById('bar-summary').textContent = `${totalQty} ${t.itemsWord}`;
+      document.getElementById('bar-total').textContent = `${totalPrice.toFixed(2)} ${t.currency}`;
+      document.getElementById('drawer-total-price').textContent = `${totalPrice.toFixed(2)} ${t.currency}`;
+
+      const lines = bag.map(b => {
+        const item = MENU_ITEMS.find(m => m.id === b.id);
+        return `${b.qty}x ${item ? (currentLang === 'ar' ? item.nameAr : item.nameEn) : b.id}`;
+      }).join('%0A');
+      const waUrl = `https://wa.me/962792670595?text=AJDA%20Order:%0A${lines}%0ATotal:%20${totalPrice.toFixed(2)}%20JOD`;
+      document.getElementById('whatsapp-checkout-link').href = waUrl;
+      document.getElementById('drawer-whatsapp-link').href = waUrl;
+
+      const drawerList = document.getElementById('drawer-items');
+      drawerList.innerHTML = bag.map(b => {
+        const item = MENU_ITEMS.find(m => m.id === b.id);
+        if (!item) return '';
+        return `
+          <div class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-md bg-light-surface-container-low">
+            <div class="flex flex-col">
+              <span class="font-title text-title-md text-light-on-surface">${currentLang === 'ar' ? item.nameAr : item.nameEn}</span>
+              <span class="font-mono text-mono-price text-light-primary tabular-nums">${(item.price * b.qty).toFixed(2)} ${t.currency}</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="changeQty('${b.id}', -1)" class="w-8 h-8 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg">-</button>
+              <span class="font-mono text-mono-price px-gutter-xs tabular-nums">${b.qty}</span>
+              <button type="button" onclick="changeQty('${b.id}', 1)" class="w-8 h-8 rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function addItemToBag(id) {
+      const existing = bag.find(b => b.id === id);
+      if (existing) existing.qty += 1;
+      else bag.push({ id, qty: 1 });
+      updateBagUI();
+    }
+
+    function addComboToBag() {
+      addItemToBag('spanish-latte');
+      addItemToBag('melting-cake');
+    }
+
+    function changeQty(id, delta) {
+      const idx = bag.findIndex(b => b.id === id);
+      if (idx === -1) return;
+      bag[idx].qty += delta;
+      if (bag[idx].qty <= 0) bag.splice(idx, 1);
+      updateBagUI();
+    }
+
+    document.querySelectorAll('.cat-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentCat = btn.dataset.cat;
+        document.querySelectorAll('.cat-tab').forEach(b => {
+          const active = b.dataset.cat === currentCat;
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+          b.className = active
+            ? 'cat-tab inline-flex items-center gap-gutter-xs rounded-md px-gutter-md py-2 bg-light-primary text-light-on-primary shadow-sm transition-colors duration-state-change'
+            : 'cat-tab inline-flex items-center gap-gutter-xs rounded-md px-gutter-md py-2 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+        });
+        renderMenu();
+      });
+    });
+
+    document.getElementById('lang-toggle').addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('lang-label').textContent = currentLang === 'en' ? 'العربية' : 'English';
+      const t = I18N[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.textContent = t[key];
+      });
+      renderMenu();
+      updateBagUI();
+    });
+
+    document.getElementById('open-bag-btn').addEventListener('click', () => {
+      document.getElementById('bag-drawer').hidden = false;
+    });
+    document.getElementById('close-bag-btn').addEventListener('click', () => {
+      document.getElementById('bag-drawer').hidden = true;
+    });
+
+    function attachTiltListeners() {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced) return;
+      document.querySelectorAll('.tilt-3d').forEach(card => {
+        if (card.dataset.tiltBound) return;
+        card.dataset.tiltBound = '1';
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = `rotateX(${(-y * 8).toFixed(2)}deg) rotateY(${(x * 8).toFixed(2)}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
+        });
+      });
+    }
+
+    renderMenu();
+    updateBagUI();
+    attachTiltListeners();
+  </script>
+
+
+</body></html>

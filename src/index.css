@@ -1,0 +1,180 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "ajda-light";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #fcf9f3;
+  --color-base-200: #f1ede8;
+  --color-base-300: #e5e2dd;
+  --color-base-content: #1c1c19;
+
+  --color-primary: #00268f;
+  --color-primary-content: #ffffff;
+
+  --color-secondary: #a73a13;
+  --color-secondary-content: #ffffff;
+
+  --color-accent: #163cb8;
+  --color-accent-content: #ffffff;
+
+  --color-neutral: #31302d;
+  --color-neutral-content: #f3f0eb;
+
+  --color-info: #163cb8;
+  --color-info-content: #ffffff;
+
+  --color-success: #003c29;
+  --color-success-content: #ffffff;
+
+  --color-warning: #fe794e;
+  --color-warning-content: #6a1b00;
+
+  --color-error: #ba1a1a;
+  --color-error-content: #ffffff;
+
+  --radius-selector: 0.75rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1rem;
+  --border: 1px;
+}
+
+@plugin "daisyui/theme" {
+  name: "ajda-dark";
+  default: false;
+  prefersdark: true;
+  color-scheme: dark;
+
+  --color-base-100: #131311;
+  --color-base-200: #1c1c19;
+  --color-base-300: #2a2a27;
+  --color-base-content: #e5e2dd;
+
+  --color-primary: #b8c3ff;
+  --color-primary-content: #002487;
+
+  --color-secondary: #ffb59e;
+  --color-secondary-content: #5e1700;
+
+  --color-accent: #163cb8;
+  --color-accent-content: #e5e2dd;
+
+  --color-neutral: #e5e2dd;
+  --color-neutral-content: #1c1c19;
+
+  --color-info: #a7b6ff;
+  --color-info-content: #002487;
+
+  --color-success: #8ad6b3;
+  --color-success-content: #003826;
+
+  --color-warning: #ffa589;
+  --color-warning-content: #5e1700;
+
+  --color-error: #ffb4ab;
+  --color-error-content: #690005;
+
+  --radius-selector: 0.75rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1rem;
+  --border: 1px;
+}
+
+@theme inline {
+  --font-display: "Syne", "Cairo", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Cairo", sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-surface-card: var(--ajda-card);
+  --color-surface-soft: var(--ajda-card-soft);
+  --color-surface-variant: var(--ajda-variant);
+  --color-ink-muted: var(--ajda-muted);
+  --color-hairline: var(--ajda-outline);
+  --color-roastery-bg: var(--ajda-roastery-bg);
+  --color-roastery-ink: var(--ajda-roastery-ink);
+  --color-bar-accent: var(--ajda-bar-accent);
+}
+
+:root {
+  --ajda-card: #ffffff;
+  --ajda-card-soft: #f6f3ee;
+  --ajda-variant: #e1e1f2;
+  --ajda-muted: #444654;
+  --ajda-outline: #c4c5d6;
+  --ajda-roastery-bg: #00268f;
+  --ajda-roastery-ink: #ffffff;
+  --ajda-bar-accent: #fe794e;
+  --ajda-shadow-tint: rgba(0, 38, 143, 0.14);
+}
+
+:root.dark {
+  --ajda-card: #1c1c19;
+  --ajda-card-soft: #20201d;
+  --ajda-variant: #2a2b36;
+  --ajda-muted: #c4c5d6;
+  --ajda-outline: #444654;
+  --ajda-roastery-bg: #163cb8;
+  --ajda-roastery-ink: #ffffff;
+  --ajda-bar-accent: #ffb59e;
+  --ajda-shadow-tint: rgba(0, 0, 0, 0.45);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-base-100);
+  color: var(--color-base-content);
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--color-base-100);
+  color: var(--color-base-content);
+  overflow-x: clip;
+}
+
+html[dir="rtl"] body {
+  font-family: "Cairo", "Plus Jakarta Sans", sans-serif;
+}
+
+html[dir="rtl"] .font-display {
+  font-family: "Cairo", "Syne", sans-serif;
+}
+
+.stage-3d {
+  perspective: 1100px;
+}
+
+.tilt-3d {
+  transform-style: preserve-3d;
+  transition:
+    transform 200ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 200ms ease-out;
+  box-shadow:
+    0 20px 42px -14px var(--ajda-shadow-tint),
+    0 6px 16px -6px rgba(28, 28, 25, 0.08);
+}
+
+.float-z-sm {
+  transform: translateZ(24px);
+}
+
+.float-z-lg {
+  transform: translateZ(40px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .tilt-3d {
+    transition: none !important;
+    transform: none !important;
+  }
+  .float-z-sm,
+  .float-z-lg {
+    transform: none !important;
+  }
+}
